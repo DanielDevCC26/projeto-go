@@ -29,21 +29,21 @@ func main() {
 			fmt.Println("O seu chute tem que ser um número inteiro")
 			continue
 		}
-		
+
 		chutes[i] = chuteInt
-		
+
 		switch {
 		case chuteInt < x:
 			fmt.Println("Você errou. O número sorteado é maior que", chuteInt)
 		case chuteInt > x:
 			fmt.Println("Você errou. O número sorteado é menor que", chuteInt)
 		case chuteInt == x:
-    fmt.Printf(
-		"Parabéns! Você acertou! O número era: %d\n"+
-			"Você acertou em %d tentativas.\n"+
-			"Essas foram as suas tentativas: %v\n",
-		x, i+1, chutes[:i],
-	)
+			fmt.Printf(
+				"Parabéns! Você acertou! O número era: %d\n"+
+					"Você acertou em %d tentativas.\n"+
+					"Essas foram as suas tentativas: %v\n",
+				x, i+1, chutes[:i],
+			)
 		}
 
 	}
